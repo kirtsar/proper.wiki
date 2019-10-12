@@ -4,3 +4,5 @@ Wiki-страница, посвященная тому, как всё это и�
 ***
 [zhegalkin : полиномы Жегалкина](https://github.com/kirtsar/proper/wiki/zhegalkin.jl)
 
+[family: семейства булевых функций](https://github.com/kirtsar/proper/wiki/family.jl)
+
