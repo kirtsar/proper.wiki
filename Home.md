@@ -6,3 +6,5 @@ Wiki-страница, посвященная тому, как всё это и�
 
 [family: семейства булевых функций](https://github.com/kirtsar/proper/wiki/family.jl)
 
+[proper: основые функции для работы с правильными семействами](https://github.com/kirtsar/proper/wiki/proper)
+
